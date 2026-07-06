@@ -1,24 +1,50 @@
 # CodexGUI
 
-Interface gráfica em português para o OpenAI Codex CLI.
+Interface desktop em português brasileiro para usar o OpenAI Codex CLI.
 
-## Objetivo
+## Recursos
 
-Criar uma aplicação desktop Linux ARM64 para utilizar o Codex sem depender do terminal.
+- Janela gráfica com PySide6.
+- Tema escuro.
+- Área de conversa no estilo ChatGPT.
+- Campo de entrada e botão Enviar.
+- Integração com o comando `/home/orangepi/.local/bin/codex exec "pergunta"`.
 
-## Plataforma alvo
+## Ambiente
 
 - Debian 12 ARM64
-- Orange Pi 5 Pro
-- Linux x86_64
-
-## Tecnologias
-
-- Python
+- Python 3.11
 - PySide6
-- Qt6
-- OpenAI Codex CLI
+- Codex CLI instalado em `/home/orangepi/.local/bin/codex`
 
-## Status
+## Instalação
 
-Em desenvolvimento.
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+## Execução
+
+```bash
+python main.py
+```
+
+## Estrutura
+
+```text
+main.py
+requirements.txt
+README.md
+codexgui/
+  backend/
+    codex_process.py
+  gui/
+    main_window.py
+    styles.py
+```
+
+## Observações
+
+A primeira versão executa uma pergunta por vez. Enquanto o Codex está processando, o campo de entrada e o botão Enviar ficam desativados.
