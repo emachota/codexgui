@@ -1,0 +1,178 @@
+QMainWindow,
+QWidget {
+    background-color: #101216;
+    color: #e6edf3;
+    font-family: "Segoe UI", "Noto Sans", sans-serif;
+    font-size: 14px;
+}
+
+QSplitter::handle {
+    background-color: #20242b;
+    width: 1px;
+}
+
+QWidget#sidebar {
+    background-color: #15181d;
+    border-right: 1px solid #252a32;
+}
+
+QLabel#appTitle {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 700;
+    padding: 4px 2px 10px 2px;
+}
+
+QLabel#sectionLabel {
+    color: #8b949e;
+    font-size: 12px;
+    font-weight: 700;
+    padding-top: 10px;
+    text-transform: uppercase;
+}
+
+QPushButton#sidebarButton,
+QPushButton#sendButton,
+QPushButton#stopButton {
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    color: #f0f6fc;
+    font-weight: 600;
+    padding: 10px 14px;
+}
+
+QPushButton#sidebarButton {
+    background-color: #1c2128;
+    text-align: left;
+}
+
+QPushButton#sidebarButton:hover {
+    background-color: #262c36;
+}
+
+QPushButton#sendButton {
+    background-color: #238636;
+    min-width: 96px;
+}
+
+QPushButton#sendButton:hover {
+    background-color: #2ea043;
+}
+
+QPushButton#stopButton {
+    background-color: #2d333b;
+    min-width: 96px;
+}
+
+QPushButton#stopButton:hover {
+    background-color: #3a2227;
+    border-color: #da3633;
+}
+
+QPushButton:disabled {
+    background-color: #21262d;
+    border-color: #30363d;
+    color: #6e7681;
+}
+
+QTreeView#fileTree,
+QListWidget#historyList {
+    background-color: #111418;
+    border: 1px solid #252a32;
+    border-radius: 6px;
+    color: #c9d1d9;
+    padding: 6px;
+    selection-background-color: #1f6feb;
+    selection-color: #ffffff;
+}
+
+QTreeView::item,
+QListWidget::item {
+    border-radius: 4px;
+    padding: 6px;
+}
+
+QTreeView::item:hover,
+QListWidget::item:hover {
+    background-color: #1c2128;
+}
+
+QWidget#chatPanel,
+QWidget#messagesHost {
+    background-color: #0d1117;
+}
+
+QScrollArea#conversationView {
+    background-color: #0d1117;
+    border: 0;
+}
+
+QFrame#messageCard {
+    border: 1px solid #30363d;
+    border-radius: 8px;
+}
+
+QFrame#messageCard[role="assistant"] {
+    background-color: #161b22;
+}
+
+QFrame#messageCard[role="user"] {
+    background-color: #1f2f46;
+    border-color: #2f81f7;
+}
+
+QLabel#messageSender {
+    color: #8b949e;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+QLabel#messageSender[role="user"] {
+    color: #d2e4ff;
+}
+
+QTextBrowser#messageBody {
+    background: transparent;
+    border: 0;
+    color: #e6edf3;
+    selection-background-color: #1f6feb;
+}
+
+QFrame#composer {
+    background-color: #15181d;
+    border-top: 1px solid #252a32;
+}
+
+QPlainTextEdit#promptInput {
+    background-color: #0d1117;
+    border: 1px solid #30363d;
+    border-radius: 8px;
+    color: #f0f6fc;
+    padding: 12px;
+    selection-background-color: #1f6feb;
+}
+
+QPlainTextEdit#promptInput:focus {
+    border-color: #58a6ff;
+}
+
+QScrollBar:vertical {
+    background: #0d1117;
+    width: 12px;
+    margin: 0;
+}
+
+QScrollBar::handle:vertical {
+    background: #30363d;
+    border-radius: 6px;
+    min-height: 28px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #484f58;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0;
+}
